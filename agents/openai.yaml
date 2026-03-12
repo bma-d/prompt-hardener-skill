@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Hardener"
+  short_description: "Harden prompts for reliable agent behavior"
+  default_prompt: "Use $prompt-hardener to review and rewrite this prompt for GPT-5.4 with minimal, high-leverage changes."
